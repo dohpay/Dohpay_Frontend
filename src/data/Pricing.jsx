@@ -1,0 +1,51 @@
+const PricingPlans = [
+    {
+      name: 'Starter',
+      price: 'KES 250,000',
+      description: 'Perfect for small bars and restaurants',
+      features: [
+        '2-tap dispensing system',
+        'Basic temperature control',
+        'Standard record keeping',
+        'Email support',
+        '1-year warranty',
+        'Basic installation',
+      ],
+      popular: false,
+    },
+    {
+      name: 'Professional',
+      price: 'KES 450,000',
+      description: 'Ideal for medium-sized establishments',
+      features: [
+        '4-tap dispensing system',
+        'Advanced temperature control',
+        'Comprehensive analytics',
+        'Priority phone support',
+        '2-year warranty',
+        'Professional installation',
+        'Staff training included',
+        'Remote monitoring',
+      ],
+      popular: true,
+    },
+    {
+      name: 'Enterprise',
+      price: 'KES 600,000',
+      description: 'For large venues and chains',
+      features: [
+        '8-tap dispensing system',
+        'Premium temperature control',
+        'Advanced analytics & reporting',
+        '24/7 dedicated support',
+        '3-year warranty',
+        'White-glove installation',
+        'Comprehensive training',
+        'Remote monitoring & maintenance',
+        'Custom branding options',
+        'Multi-location management',
+      ],
+      popular: false,
+    },
+  ];
+ export default PricingPlans
